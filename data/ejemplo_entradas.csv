@@ -1,0 +1,9 @@
+age,job,marital,education,default,housing,loan,previous,poutcome,campaign,pdays
+56,admin.,married,basic.9y,no,yes,no,0,nonexistent,2,999
+47,blue-collar,married,basic.9y,no,yes,no,0,nonexistent,1,999
+44,admin.,single,high.school,no,yes,no,1,failure,2,999
+55,admin.,married,university.degree,no,yes,no,0,nonexistent,3,999
+36,admin.,single,university.degree,no,yes,no,0,nonexistent,2,999
+34,admin.,divorced,high.school,no,yes,no,0,nonexistent,3,999
+40,technician,married,professional.course,no,yes,no,0,nonexistent,2,999
+49,blue-collar,married,basic.9y,no,no,no,1,failure,2,999
